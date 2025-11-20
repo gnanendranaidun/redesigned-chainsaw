@@ -1,0 +1,15 @@
+torch
+torchvision
+torchaudio
+transformers
+datasets
+faiss-cpu
+numpy
+pandas
+tqdm
+opencv-python
+matplotlib
+soundfile
+librosa
+accelerate
+sentencepiece
